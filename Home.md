@@ -32,4 +32,4 @@ New resources are not saved to a page, they will show at the bottom of the list 
 ### Version 1.0
 Initial Release<br>
 Vanilla: Full tested<br>
-Spaced Out: Beta Release: Multiple asteroid behavior request for feedback.
+Spaced Out: Mod works, but feedback request on how multiple asteroids should work.
