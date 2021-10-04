@@ -1,5 +1,5 @@
 # **Pinned Resource List Extended**
-
+[Download link](https://github.com/SirDiazo/DazRscListSort/releases/tag/1.0)
 * Upgrade the Pinned Resource List to have 5 pages you can switch between.
 * Sort Resources in desired order, not just alphabetical.
 
@@ -27,3 +27,9 @@ New resources are not saved to a page, they will show at the bottom of the list 
 -Click the "Clear New" button to remove them.
 
 -Enable sort mode and click an arrow, this will add that resource to that page's list and remove it from the New list.
+
+## Version History
+### Version 1.0
+Initial Release<br>
+Vanilla: Full tested<br>
+Spaced Out: Beta Release: Multiple asteroid behavior request for feedback.
