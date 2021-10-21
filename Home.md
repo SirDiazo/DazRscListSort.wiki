@@ -1,5 +1,5 @@
 # **Pinned Resource List Extended**
-[Download link](https://github.com/SirDiazo/DazRscListSort/releases/tag/1.0)
+[Download link](https://github.com/SirDiazo/DazRscListSort/releases/tag/1.1)
 * Upgrade the Pinned Resource List to have 5 pages you can switch between.
 * Sort Resources in desired order, not just alphabetical.
 
@@ -9,17 +9,22 @@
 
 ![Sort Button](https://github.com/SirDiazo/DazRscListSort/blob/main/SortListSortButton.jpg) Sort button to enable or disable Sort Mode.
 
+![Lock Page](https://github.com/SirDiazo/DazRscListSort/blob/main/SortListLocked.jpg) Lock a page so it shows the same resources on all worlds. (Right-Click on page button)
+
+## Lock Page
+
+When you right-click on the selected page's button, it will change from Green to Purple.<br>
+In this mode, the items on the page will display the same across all worlds in the game.<br>
+When the button is green, the page will display a different list of resources for each world. (Base game behavior)<br>
+(For single asteroid games, this effectively gives you 10 pages to use.)
+
 ## Sort Mode and "New" resources
 
 ![Sort Mode](https://github.com/SirDiazo/DazRscListSort/blob/main/SortListNewCrop.jpg)
 ### Sort Mode
-Click on the Sort button to enter this mode.
+Click on the Sort button to enter (and exit) this mode.
 
 Use the Up or Down arrows to change sort order.
-
-If the All Resources window is closed (the "See All" text below the Pinned Resources Window), Sort Mode will be automatically exited when your mouse leaves the Pinned Resource Windows screen area. (Clicking the Sort button will also exit sort mode.)
-
-If the All Resources window is open, Sort Mode will stay enabled until you click the Sort button again, or close the All Resources window.
 
 ### New Resources
 New resources are not saved to a page, they will show at the bottom of the list until you either:
@@ -28,7 +33,22 @@ New resources are not saved to a page, they will show at the bottom of the list 
 
 -Enable sort mode and click an arrow, this will add that resource to that page's list and remove it from the New list.
 
+## Known Issues (including other Mods compatibility)
+**The list seems to be slow to update after I click a button:**<br>
+The game is hard-coded to only update the Pinned Resources Window list once a second, there is nothing I can do about this.
+
+**Items in the list are in the wrong place on the screen:**<br>
+If page is changing at the same time as the game adds an item to the list, it can cause the list items to be placed in the wrong screen location.<br> Change the page (or add/remove an item) to force the list to refresh and it should fix itself. 
+
+**The resource amount is displaying underneath the Sort Arrows:**<br>
+This happens when the game adds an item to the list while in sort mode.<br>
+Exit and re-enter sort mode to fix.<br>
+Or just ignore it, sort arrows still work if the amount numbers are displayed.
+
 ## Version History
+### Version 1.1
+Full compatibility with both Vanilla and Spaced-Out DLC.
+
 ### Version 1.0
 Initial Release<br>
 Vanilla: Full tested<br>
