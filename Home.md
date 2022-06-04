@@ -1,7 +1,7 @@
 # **Pinned Resource List Extended (Discontinued)**
-June 2022: Mod Discontinued.
-Per user reports crashes on latest version.
-I place the Mod in the Public Domain if someone wishes to fix it.
+June 2022: Mod Discontinued.<br>
+Per user reports crashes on latest version.<br>
+I place the Mod in the Public Domain if someone wishes to fix it.<br>
 [Download link](https://github.com/SirDiazo/DazRscListSort/releases/tag/1.1)
 * Upgrade the Pinned Resource List to have 5 pages you can switch between.
 * Sort Resources in desired order, not just alphabetical.
